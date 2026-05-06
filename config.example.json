@@ -1,0 +1,9 @@
+{
+  "rpc_url": "YOUR_ALCHEMY_RPC_URL",
+  "private_key": "YOUR_PRIVATE_KEY",
+  "contract_address": "0x3570e601BFe4E5403b8eF90680c9514aFB8e4D2d",
+  "telegram": {
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID"
+  }
+}
